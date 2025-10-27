@@ -1,0 +1,54 @@
+{
+  "term": "Spring",
+  "year": "2002",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "Literature",
+      "Fiction"
+    ],
+    [
+      "Humanities",
+      "Literature",
+      "Comparative Literature"
+    ],
+    [
+      "Humanities",
+      "Literature",
+      "Criticism"
+    ]
+  ],
+  "legacy_uid": "f69e52ef-f320-c8bf-eeb4-e61d84e9d1e7",
+  "instructors": {
+    "content": [
+      "52278658-f46a-1c14-cd87-fe547a32fed8",
+      "eacd24f8-fedc-ae68-0858-42943042b346"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "2681ba56-631e-abc9-88cb-6e697c4cf79b",
+    "website": "21l-003-introduction-to-fiction-spring-2002"
+  },
+  "course_title": "Introduction to Fiction",
+  "course_description": "This course investigates the uses and boundaries of fiction in a range of novels and narrative styles, traditional and innovative, western and non-western, and raises questions about the pleasures and meanings of verbal texts in different cultures, times, and forms.\n",
+  "department_numbers": [
+    "21L"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "21L.003",
+  "course_image_thumbnail": {
+    "content": "9ea25ee9-3eee-af94-4dc0-8ef7d18e6ad5",
+    "website": "21l-003-introduction-to-fiction-spring-2002"
+  },
+  "learning_resource_types": [
+    "Written Assignments"
+  ],
+  "site_uid": "bf074635-b084-4af5-a7a1-da942925bcdf",
+  "site_short_id": "21l.003-spring-2002",
+  "site_url_path": "courses/21l-003-introduction-to-fiction-spring-2002",
+  "title": "Course Metadata"
+}
